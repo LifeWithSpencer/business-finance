@@ -1,0 +1,23 @@
+{
+  "name": "smartinvoice-api",
+  "version": "1.0.0",
+  "description": "Invoice & payment tracking API for small businesses",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "global": "^4.4.0",
+    "jsonwebtoken": "^9.0.0",
+    "mongodb": "^7.1.1",
+    "mongoose": "^7.8.9",
+    "nodemailer": "^8.0.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
